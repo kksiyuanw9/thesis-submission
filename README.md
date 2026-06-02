@@ -40,7 +40,6 @@ outputs/ : Experimental outputs, including attribution rankings and evaluation r
 requirements.txt : List of Python packages required to reproduce the experiments
 references.bib : Bibliography database used for the thesis
 data.txt : Documentation of the datasets used in this thesis, including links to the publicly available SST-2 and TweetEval datasets on Hugging Face
-thesis.pdf : PDF version of this thesis
 README.md : Instructions for setting up the environment and reproducing the experiments
 addition/ : Figure 1.1 and its python script
 
