@@ -1,0 +1,9 @@
+Datasets used in this thesis:
+
+1. SST-2
+https://huggingface.co/datasets/stanfordnlp/sst2
+
+2. TweetEval
+https://huggingface.co/datasets/cardiffnlp/tweet_eval
+
+The datasets are publicly available and were downloaded using the Hugging Face datasets library.
